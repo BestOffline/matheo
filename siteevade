@@ -1,0 +1,150 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Evade - Touches (AZERTY)</title>
+  <style>
+    :root{--card:#0b1220;--accent:#06b6d4;--muted:#9aa5b1;--glass:rgba(255,255,255,0.03)}
+    *{box-sizing:border-box}
+    body{margin:0;font-family:Inter,system-ui,Segoe UI,Roboto,'Helvetica Neue',Arial;color:#e6eef6;min-height:100vh;background:#000 url('https://static.wikia.nocookie.net/evade-nextbot/images/0/05/EvadeBG.png') center/cover fixed no-repeat;}
+    .wrap{max-width:1000px;margin:36px auto;padding:24px;background:rgba(0,0,0,0.6);border-radius:16px;}
+    header{display:flex;align-items:center;justify-content:space-between;gap:16px}
+    h1{margin:0;font-size:1.6rem}
+    p.lead{margin:6px 0 0;color:var(--muted)}
+    .card{background:linear-gradient(180deg,rgba(255,255,255,0.05),rgba(0,0,0,0.2));padding:18px;border-radius:12px;box-shadow:0 6px 18px rgba(0,0,0,0.7);margin-top:18px}
+    table{width:100%;border-collapse:collapse;margin-top:8px}
+    th,td{padding:10px 12px;text-align:left;border-bottom:1px solid rgba(255,255,255,0.08)}
+    th{color:var(--muted);font-weight:600;font-size:0.95rem}
+    td.k{font-weight:700;color:#fff;width:160px}
+    .kbd{display:inline-block;background:var(--glass);padding:6px 10px;border-radius:6px;border:1px solid rgba(255,255,255,0.1);font-weight:700}
+    .controls{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:12px}
+    @media (max-width:700px){.controls{grid-template-columns:1fr}}
+    .actions{display:flex;gap:8px}
+    button{background:var(--accent);color:#052025;border:0;padding:8px 12px;border-radius:10px;font-weight:700;cursor:pointer}
+    button.secondary{background:transparent;border:1px solid rgba(255,255,255,0.2);color:var(--muted)}
+    .keyboard{margin-top:18px;background:linear-gradient(180deg,rgba(255,255,255,0.03),rgba(0,0,0,0.2));padding:14px;border-radius:10px}
+    .kbd-row{display:flex;gap:6px;flex-wrap:wrap}
+    .key{min-width:36px;padding:8px 10px;border-radius:6px;background:rgba(255,255,255,0.05);text-align:center;font-weight:700}
+    .desc{margin-top:10px;color:var(--muted)}
+    footer{margin-top:20px;color:var(--muted);font-size:0.9rem;text-align:center}
+    .note{background:rgba(255,255,255,0.05);padding:10px;border-radius:8px;margin-top:12px;color:var(--muted)}
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <div>
+        <h1>Evade — Touches de base (AZERTY)</h1>
+        <p class="lead">Guide des touches pour jouer sur PC avec un clavier AZERTY — table complète et mini-clavier visuel.</p>
+      </div>
+      <div class="actions">
+        <button id="downloadBtn">Télécharger la page (.html)</button>
+        <button class="secondary" id="printBtn">Imprimer</button>
+      </div>
+    </header>
+
+    <section class="card" id="controls">
+      <h2 style="margin-top:0">Liste complète des touches</h2>
+      <p class="desc">Voici les touches principales utilisées dans Evade adaptées pour un clavier AZERTY.</p>
+      <table>
+        <thead>
+          <tr><th>Action</th><th>Touche (AZERTY)</th></tr>
+        </thead>
+        <tbody>
+          <tr><td class="k">Avancer / Reculer / Gauche / Droite</td><td><span class="kbd">Z</span>, <span class="kbd">S</span>, <span class="kbd">Q</span>, <span class="kbd">D</span></td></tr>
+          <tr><td class="k">Sauter</td><td><span class="kbd">Espace</span></td></tr>
+          <tr><td class="k">Utiliser un objet / item</td><td><span class="kbd">Clic gauche</span></td></tr>
+          <tr><td class="k">Zoom / viser</td><td><span class="kbd">Clic droit</span></td></tr>
+          <tr><td class="k">Interagir (ouvrir portes, relever)</td><td><span class="kbd">E</span></td></tr>
+          <tr><td class="k">Lampe / lumière</td><td><span class="kbd">F</span></td></tr>
+          <tr><td class="k">Sélection utilitaire (utility)</td><td><span class="kbd">1</span></td></tr>
+          <tr><td class="k">Sélection usable (coca, torche...)</td><td><span class="kbd">2</span></td></tr>
+          <tr><td class="k">S'accroupir / glisser / bashing</td><td><span class="kbd">Ctrl</span> ou <span class="kbd">C</span></td></tr>
+          <tr><td class="k">Se retourner (vue arrière)</td><td><span class="kbd">R</span></td></tr>
+          <tr><td class="k">Emote</td><td><span class="kbd">G</span></td></tr>
+          <tr><td class="k">Siffler (Whistle)</td><td><span class="kbd">T</span></td></tr>
+          <tr><td class="k">Changer 1re / 3e personne</td><td><span class="kbd">O</span></td></tr>
+          <tr><td class="k">Retourner au menu</td><td><span class="kbd">M</span></td></tr>
+          <tr><td class="k">Menu VIP (si disponible)</td><td><span class="kbd">N</span></td></tr>
+          <tr><td class="k">Tableau des scores / leaderboard</td><td><span class="kbd">Tab</span></td></tr>
+          <tr><td class="k">Porter un joueur à terre / gun shove</td><td><span class="kbd">A</span></td></tr>
+        </tbody>
+      </table>
+
+      <div class="note">
+        <strong>Remarque :</strong> selon les mises à jour du jeu, certaines touches peuvent être reconfigurées dans les options. Si une touche ne fonctionne pas comme prévu, vérifie les paramètres de contrôle d'Evade dans Roblox.
+      </div>
+    </section>
+
+    <section class="card keyboard" aria-label="Mini clavier visuel">
+      <h3 style="margin-top:0">Mini-clavier (AZERTY) — repères rapides</h3>
+      <div class="kbd-row" style="margin-top:8px">
+        <div class="key">²</div>
+        <div class="key">&amp;</div>
+        <div class="key">é</div>
+        <div class="key">"</div>
+        <div class="key">'</div>
+        <div class="key">(</div>
+        <div class="key">-</div>
+        <div class="key">è</div>
+        <div class="key">_</div>
+        <div class="key">ç</div>
+        <div class="key">à</div>
+      </div>
+      <div class="kbd-row" style="margin-top:8px">
+        <div class="key">Tab</div>
+        <div class="key">A</div>
+        <div class="key">Z</div>
+        <div class="key">E</div>
+        <div class="key">R</div>
+        <div class="key">T</div>
+        <div class="key">Y</div>
+        <div class="key">U</div>
+        <div class="key">I</div>
+        <div class="key">O</div>
+        <div class="key">P</div>
+      </div>
+      <div class="kbd-row" style="margin-top:8px">
+        <div class="key">Caps</div>
+        <div class="key">Q</div>
+        <div class="key">S</div>
+        <div class="key">D</div>
+        <div class="key">F</div>
+        <div class="key">G</div>
+        <div class="key">H</div>
+        <div class="key">J</div>
+        <div class="key">K</div>
+        <div class="key">L</div>
+        <div class="key">M</div>
+      </div>
+      <div class="kbd-row" style="margin-top:8px">
+        <div class="key">Shift</div>
+        <div class="key">Ctrl</div>
+        <div class="key">Win</div>
+        <div class="key">Alt</div>
+        <div class="key" style="min-width:120px">Espace</div>
+      </div>
+      <p class="desc">Touches utiles en jeu : <span class="kbd">Z Q S D</span> pour se déplacer, <span class="kbd">Espace</span> pour sauter, <span class="kbd">2</span> pour ouvrir les usables.</p>
+    </section>
+
+    <footer>
+      <p>Fichier généré : <strong>Guide Evade - AZERTY</strong> — modifie, partage ou héberge ce fichier localement. Pour toute modif (ajout d'images, francisation des labels, ou mode sombre/claire), demande-moi et je l'adapte.</p>
+    </footer>
+  </div>
+
+  <script>
+    // Téléchargement de la page en .html
+    document.getElementById('downloadBtn').addEventListener('click', function(){
+      const doc = '<!doctype html>\n' + document.documentElement.outerHTML;
+      const blob = new Blob([doc], {type:'text/html'});
+      const url = URL.createObjectURL(blob);
+      const a = document.createElement('a');
+      a.href = url; a.download = 'evade-azerty-guide.html';
+      document.body.appendChild(a); a.click(); a.remove();
+      URL.revokeObjectURL(url);
+    });
+    document.getElementById('printBtn').addEventListener('click', function(){ window.print(); });
+  </script>
+</body>
+</html>
